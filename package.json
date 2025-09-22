@@ -1,0 +1,27 @@
+{
+  "name": "sentinel-ai-scorecard",
+  "version": "1.0.0",
+  "description": "AI Readiness Scorecard Assessment Tool for Sentinel Technologies",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "cd server && npm start",
+    "dev": "cd server && npm run dev",
+    "install-server": "cd server && npm install",
+    "deploy": "gcloud app deploy",
+    "deploy-with-build": "gcloud builds submit --config cloudbuild.yaml",
+    "setup": "npm run install-server",
+    "test": "cd server && npm test"
+  },
+  "keywords": [
+    "ai",
+    "assessment",
+    "scorecard",
+    "sentinel",
+    "technologies"
+  ],
+  "author": "Sentinel Technologies",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

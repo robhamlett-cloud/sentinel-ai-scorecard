@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Readiness Scorecard - Sentinel Technologies</title>
+    <link rel="stylesheet" href="../src/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Sentinel Technologies</h2>
+                </div>
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#assessment" class="nav-link">Assessment</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">AI Readiness Scorecard</h1>
+                    <p class="hero-subtitle">Assess your organization's AI maturity and readiness with our comprehensive evaluation tool</p>
+                    <div class="hero-features">
+                        <div class="feature">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Strategic Assessment</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Governance & Ethics</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-database"></i>
+                            <span>Data Readiness</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-cogs"></i>
+                            <span>Technology Infrastructure</span>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" onclick="startAssessment('quick')">
+                            <i class="fas fa-bolt"></i>
+                            Quick Assessment (10 min)
+                        </button>
+                        <button class="btn btn-secondary" onclick="startAssessment('full')">
+                            <i class="fas fa-clipboard-list"></i>
+                            Full Assessment (25 min)
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="scorecard-preview">
+                        <div class="scorecard-header">
+                            <h3>AI Readiness Score</h3>
+                        </div>
+                        <div class="scorecard-body">
+                            <div class="score-circle">
+                                <span class="score-number">85</span>
+                                <span class="score-label">Score</span>
+                            </div>
+                            <div class="score-categories">
+                                <div class="category">
+                                    <span class="category-name">Strategy</span>
+                                    <div class="category-bar">
+                                        <div class="category-fill" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="category">
+                                    <span class="category-name">Governance</span>
+                                    <div class="category-bar">
+                                        <div class="category-fill" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="category">
+                                    <span class="category-name">Data</span>
+                                    <div class="category-bar">
+                                        <div class="category-fill" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Assess Your AI Readiness?</h2>
+                    <p>Understanding your organization's AI maturity is crucial for successful digital transformation</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Identify Gaps</h3>
+                        <p>Discover areas where your organization needs to improve before implementing AI solutions</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <h3>Strategic Roadmap</h3>
+                        <p>Get a clear roadmap for your AI transformation journey with prioritized recommendations</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Competitive Advantage</h3>
+                        <p>Benchmark your AI readiness against industry standards and best practices</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="assessment" class="assessment-info">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Choose Your Assessment</h2>
+                    <p>Select the assessment type that best fits your time and needs</p>
+                </div>
+                <div class="assessment-options">
+                    <div class="assessment-card">
+                        <div class="assessment-header">
+                            <h3>Quick Assessment</h3>
+                            <div class="assessment-time">
+                                <i class="fas fa-clock"></i>
+                                <span>10 minutes</span>
+                            </div>
+                        </div>
+                        <div class="assessment-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> 10 essential questions</li>
+                                <li><i class="fas fa-check"></i> Core readiness areas</li>
+                                <li><i class="fas fa-check"></i> Instant results</li>
+                                <li><i class="fas fa-check"></i> Basic recommendations</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline" onclick="startAssessment('quick')">Start Quick Assessment</button>
+                    </div>
+                    <div class="assessment-card featured">
+                        <div class="assessment-badge">Recommended</div>
+                        <div class="assessment-header">
+                            <h3>Full Assessment</h3>
+                            <div class="assessment-time">
+                                <i class="fas fa-clock"></i>
+                                <span>25 minutes</span>
+                            </div>
+                        </div>
+                        <div class="assessment-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> 25 comprehensive questions</li>
+                                <li><i class="fas fa-check"></i> All six readiness categories</li>
+                                <li><i class="fas fa-check"></i> Detailed scoring breakdown</li>
+                                <li><i class="fas fa-check"></i> Comprehensive PDF report</li>
+                                <li><i class="fas fa-check"></i> Strategic recommendations</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary" onclick="startAssessment('full')">Start Full Assessment</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sentinel Technologies</h3>
+                    <p>Empowering organizations with AI readiness assessments and strategic guidance</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@sentineltech.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sentinel Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Assessment Modal -->
+    <div id="assessmentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">AI Readiness Assessment</h2>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <div id="modalBody" class="modal-body">
+                <!-- Content will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="../src/js/app.js"></script>
+    <script src="../src/js/assessment.js"></script>
+</body>
+</html>

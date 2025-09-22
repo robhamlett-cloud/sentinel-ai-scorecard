@@ -1,0 +1,54 @@
+runtime: nodejs18
+
+env_variables:
+  NODE_ENV: production
+  PORT: 8080
+
+  # Email configuration (set these in Google Cloud Console)
+  # SMTP_HOST: smtp.gmail.com
+  # SMTP_PORT: 587
+  # SMTP_USER: your-email@gmail.com
+  # SMTP_PASS: your-app-password
+  # FROM_EMAIL: noreply@sentineltech.com
+  # ADMIN_EMAIL: admin@sentineltech.com
+
+  # Frontend URL for CORS
+  FRONTEND_URL: https://your-project-id.appspot.com
+
+automatic_scaling:
+  min_instances: 1
+  max_instances: 10
+  target_cpu_utilization: 0.6
+
+resources:
+  cpu: 1
+  memory_gb: 2
+  disk_size_gb: 20
+
+# Health check configuration
+readiness_check:
+  path: "/health"
+  check_interval_sec: 5
+  timeout_sec: 4
+  failure_threshold: 2
+  success_threshold: 2
+
+liveness_check:
+  path: "/health"
+  check_interval_sec: 30
+  timeout_sec: 4
+  failure_threshold: 2
+  success_threshold: 2
+
+# Skip files during deployment
+skip_files:
+  - ^(.*/)?#.*#$
+  - ^(.*/)?.*~$
+  - ^(.*/)?.*\.py[co]$
+  - ^(.*/)?.*/RCS/.*$
+  - ^(.*/)?\..*$
+  - ^(.*/)?.*\.log$
+  - ^(.*/)?node_modules/.*$
+  - ^(.*/)?tests/.*$
+  - ^(.*/)?test/.*$
+  - README.md
